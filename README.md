@@ -38,11 +38,11 @@ Live collide flags come from MASK **bytecode** opcodes (`phys_mask_contact_flags
 | Path | Content |
 |---|---|
 | `/workspace/roms/lg_usa/` | Full USA Redump (86 tracks + cue) from Drive |
-| `/workspace/bios/saturn/` | `sega_101.bin` / `sega_100.bin` / `vsaturn.bin` (+ inventory) |
+| `/workspace/bios/saturn/` | `mpr-17933.bin` / `sega_101.bin` (local restore; other IPL files optional) |
 | `~/.mednafen/firmware/` | symlinks to the above |
 | `~/.local/share/StrikerX3/Ymir/roms/ipl/` | symlinks |
 
-**Missing on Drive `system/`:** `mpr-17933.bin` (US/EU IPL).
+Mednafen 1.29.0 booted the full USA 86-track cue (DP-34). BIOS/ISO stay gitignored.
 
 Derived MASK/SOND/`lg_phys.wasm` are committed under `games/compilation/assets/physics/`.
 
