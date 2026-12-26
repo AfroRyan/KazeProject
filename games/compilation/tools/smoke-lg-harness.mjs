@@ -79,13 +79,30 @@ if (existsSync(polyPath)) {
   console.log("skip: victor_MASK_poly.bin (needs ISO extract)");
 }
 
-/* SOND rates documented when catalog present */
+/* SOND rates + dump-backed PCM binder (DP-33) */
 const cat = join(root, "assets/physics/sfx/sond_catalog.json");
 if (existsSync(cat)) {
   const j = JSON.parse(readFileSync(cat, "utf8"));
   const rates = (j.primary || j.rings || []).map((r) => r.rate_hz || r.rate);
   if (rates.length >= 3) {
     check(rates[0] === 2950 && rates[1] === 2939 && rates[2] === 2966, "SOND OCT/FNS rates");
+  }
+  check(j.pcm_method === "sond-region3-descriptor", "SOND PCM dump-backed binder");
+  check(j.region3 === "0x5e7c4" && j.region3_end === "0xc0884",
+    "SOND region[3] TOC 0x5e7c4..0xc0884");
+  const frames = (j.primary || []).map((r) => r.frames);
+  if (frames.length >= 3) {
+    check(frames[0] === 1949 && frames[1] === 3730 && frames[2] === 2642,
+      "SOND primary frames 1949/3730/2642");
+  }
+  const offs = (j.primary || []).map((r) => r.pcm_file_off);
+  if (offs.length >= 3) {
+    check(offs[0] === "0x6324a" && offs[1] === "0x652e0" && offs[2] === "0x6d0fa",
+      "SOND PCM file offsets region3+addr");
+  }
+  for (const n of [1, 2, 3]) {
+    check(existsSync(join(root, `assets/physics/sfx/lg_ring_r4_${n}.ogg`)),
+      `lg_ring_r4_${n}.ogg present`);
   }
 } else {
   console.log("skip: sond_catalog.json (needs ISO extract)");

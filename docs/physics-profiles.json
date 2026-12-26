@@ -94,7 +94,7 @@
           "fns": 68,
           "r5": 5,
           "n_voices": 3,
-          "note": "RingSfx(r4=2,r5=5) → SOND id=2; OCT/FNS rate + 3-voice detune stack (DP-27/28)"
+          "note": "RingSfx(r4=2,r5=5) → SOND id=2; dump-backed PCM @0x6b1c (DP-33); OCT/FNS rate + 3-voice detune stack (DP-27/28)"
         }
       },
       "constants": {
@@ -168,6 +168,6 @@
     "invented_attract_fsm"
   ],
   "partial_audio": {
-    "lg_sond_pcm_host": "assets/physics/sfx/ — extracted SOND PCM, not live SCSP DSP"
+    "lg_sond_pcm_host": "assets/physics/sfx/ — dump-backed SOND region[3] PCM, not live SCSP DSP"
   }
 }
