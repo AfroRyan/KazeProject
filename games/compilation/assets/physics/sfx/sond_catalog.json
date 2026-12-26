@@ -1,38 +1,142 @@
 {
+  "note": "Dump-backed SOND region[3] descriptor binder (DP-33); PCM s16be at region3+addr",
+  "pcm_method": "sond-region3-descriptor",
+  "pcm_extracted": true,
+  "region3": "0x5e7c4",
+  "region3_end": "0xc0884",
+  "descriptor": "vol:u16 id:u16 addr:u16 0:u16 length:u16 001f 001f 007f",
   "primary": [
     {
       "r4": 1,
+      "id": 1,
+      "addr": "0x4a86",
+      "length": 3899,
+      "frames": 1949,
+      "pcm_file_off": "0x6324a",
+      "pcm_bytes": 3898,
+      "format": "s16be",
       "pitch": "0xe048",
       "oct": -4,
       "fns": 72,
       "rate_hz": 2950,
-      "sid": "0x4a86",
-      "pcm_off": "0x8ad73",
-      "pcm_bytes": 2744,
+      "voices": [
+        {
+          "pitch": "0xe048",
+          "oct": -4,
+          "fns": 72,
+          "rate_hz": 2950,
+          "layer": 5,
+          "desc_off": "0x5eba0"
+        },
+        {
+          "pitch": "0xe048",
+          "oct": -4,
+          "fns": 72,
+          "rate_hz": 2950,
+          "layer": 5,
+          "desc_off": "0x5ebc0"
+        },
+        {
+          "pitch": "0xe048",
+          "oct": -4,
+          "fns": 72,
+          "rate_hz": 2950,
+          "layer": 5,
+          "desc_off": "0x5ebe0"
+        }
+      ],
       "wav": "lg_ring_r4_1.wav",
       "ogg": "lg_ring_r4_1.ogg"
     },
     {
       "r4": 2,
+      "id": 2,
+      "addr": "0x6b1c",
+      "length": 7461,
+      "frames": 3730,
+      "pcm_file_off": "0x652e0",
+      "pcm_bytes": 7460,
+      "format": "s16be",
       "pitch": "0xe044",
       "oct": -4,
       "fns": 68,
       "rate_hz": 2939,
-      "sid": "0x6b1c",
-      "pcm_off": "0x8ea3d",
-      "pcm_bytes": 2550,
+      "voices": [
+        {
+          "pitch": "0xe044",
+          "oct": -4,
+          "fns": 68,
+          "rate_hz": 2939,
+          "layer": 5,
+          "desc_off": "0x5f498"
+        },
+        {
+          "pitch": "0xe04e",
+          "oct": -4,
+          "fns": 78,
+          "rate_hz": 2966,
+          "layer": 6,
+          "desc_off": "0x5f4b8"
+        },
+        {
+          "pitch": "0xe04e",
+          "oct": -4,
+          "fns": 78,
+          "rate_hz": 2966,
+          "layer": 6,
+          "desc_off": "0x5f4d8"
+        }
+      ],
       "wav": "lg_ring_r4_2.wav",
       "ogg": "lg_ring_r4_2.ogg"
     },
     {
       "r4": 3,
+      "id": 3,
+      "addr": "0xe936",
+      "length": 5285,
+      "frames": 2642,
+      "pcm_file_off": "0x6d0fa",
+      "pcm_bytes": 5284,
+      "format": "s16be",
       "pitch": "0xe04e",
       "oct": -4,
       "fns": 78,
       "rate_hz": 2966,
-      "sid": "0xe936",
-      "pcm_off": "0xb0d8f",
-      "pcm_bytes": 2510,
+      "voices": [
+        {
+          "pitch": "0xe04e",
+          "oct": -4,
+          "fns": 78,
+          "rate_hz": 2966,
+          "layer": 6,
+          "desc_off": "0x5f4fc"
+        },
+        {
+          "pitch": "0xe043",
+          "oct": -4,
+          "fns": 67,
+          "rate_hz": 2937,
+          "layer": 5,
+          "desc_off": "0x5f51c"
+        },
+        {
+          "pitch": "0xe043",
+          "oct": -4,
+          "fns": 67,
+          "rate_hz": 2937,
+          "layer": 5,
+          "desc_off": "0x5f53c"
+        },
+        {
+          "pitch": "0xe043",
+          "oct": -4,
+          "fns": 67,
+          "rate_hz": 2937,
+          "layer": 5,
+          "desc_off": "0x5f55c"
+        }
+      ],
       "wav": "lg_ring_r4_3.wav",
       "ogg": "lg_ring_r4_3.ogg"
     }
@@ -44,7 +148,8 @@
         2950,
         2950,
         2950
-      ]
+      ],
+      "addr": "0x4a86"
     },
     "2": {
       "n_voices": 3,
@@ -52,7 +157,8 @@
         2939,
         2966,
         2966
-      ]
+      ],
+      "addr": "0x6b1c"
     },
     "3": {
       "n_voices": 4,
@@ -61,7 +167,8 @@
         2937,
         2937,
         2937
-      ]
+      ],
+      "addr": "0xe936"
     }
   },
   "r5": {
@@ -69,6 +176,10 @@
     "type5_10": 1,
     "gain_scale": "r5/5"
   },
-  "pcm_extracted": true,
-  "note": "PCM regions heuristically sliced from SOND body; rates dump-backed OCT/FNS"
+  "descriptor_count": 76,
+  "ash2": {
+    "ringsfx_va": "0x060116E0",
+    "play_va": "0x06064412",
+    "note": "A.SH2 RingSfx queues r4 ids; PCM descriptors live in VICTOR.RES SOND region[3]"
+  }
 }

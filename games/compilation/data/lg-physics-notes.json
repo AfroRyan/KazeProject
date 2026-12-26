@@ -26,7 +26,9 @@
   "sfx": {
     "ring_case8": { "r4": 2, "r5": 5, "voices": 3, "rates_hz": [2939, 2966, 2966] },
     "oct_fns": "rate = 44100 * (FNS+1024)/1024 * 2^OCT",
-    "assets": "assets/physics/sfx/lg_ring_r4_{1,2,3}.ogg — MISSING until ISO extract"
+    "assets": "assets/physics/sfx/lg_ring_r4_{1,2,3}.ogg — dump-backed SOND region[3] PCM (DP-33)",
+    "pcm_method": "sond-region3-descriptor",
+    "primary_frames": [1949, 3730, 2642]
   },
   "credits_caption": "Viber Coder: Ryan Fisher"
 }

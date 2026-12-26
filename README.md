@@ -45,6 +45,7 @@ Live collide flags come from MASK **bytecode** opcodes (`phys_mask_contact_flags
 **Missing on Drive `system/`:** `mpr-17933.bin` (US/EU IPL).
 
 Derived MASK/SOND/`lg_phys.wasm` are committed under `games/compilation/assets/physics/`.
+SOND collision OGGs are dump-backed region[3] PCM slices (DP-33); rates 2950/2939/2966 Hz.
 
 ## Credits
 

@@ -1,12 +1,12 @@
 # Compilation frontend progress
 
-**Status (2026-11-24):** Drive assets imported locally. DP-30 binder still green.
-MASK poly/segs + SOND oggs + `lg_phys.wasm` restored into the repo from LG USA
-Redump extract. Flipper shell kept. Caption **Viber Coder: Ryan Fisher**.
+**Status (2026-12-25):** DP-33 SOND PCM binder is dump-backed. Collision OGGs
+slice signed 16-bit BE samples from VICTOR.RES SOND region[3] descriptors.
+Rates stay 2950/2939/2966 Hz. Flipper shell kept. Caption **Viber Coder: Ryan Fisher**.
 
 Workspace: `games/compilation/` · repo `github.com/AfroRyan/KazeProject`
 
-## Drive import (2026-11-24)
+## Drive import (local only)
 
 | Item | Location | In git? |
 |---|---|---|
@@ -18,7 +18,7 @@ Workspace: `games/compilation/` · repo `github.com/AfroRyan/KazeProject`
 | Mednafen firmware symlinks | `~/.mednafen/firmware/{mpr-17933,sega_101,sega_100}.bin` | local |
 | Ymir IPL symlinks | `~/.local/share/StrikerX3/Ymir/roms/ipl/` | local |
 | Derived MASK poly 1404B / segs **659** | `assets/physics/victor_MASK_*` | **yes** |
-| Derived SOND oggs + catalog | `assets/physics/sfx/` | **yes** (PCM heuristic) |
+| Derived SOND oggs + catalog | `assets/physics/sfx/` | **yes** (PCM dump-backed) |
 | `lg_phys.wasm` | `assets/physics/lg_phys.wasm` | **yes** |
 
 Drive folder: https://drive.google.com/drive/folders/1KkH3hNpEG6isq-qKTFMRkrlvUHe16PTj  
@@ -34,7 +34,7 @@ Drive folder: https://drive.google.com/drive/folders/1KkH3hNpEG6isq-qKTFMRkrlvUH
 | Bounce | reads `contact_flags`, **not** RES word4 |
 | MASK segs/poly | TOC MASK→BACK · poly 1404B · **659** segs (notes formerly said 653) |
 | WASM | `assets/physics/lg_phys.wasm` (clang wasm32) |
-| SOND | `sfx/lg_ring_r4_{1,2,3}.ogg` + catalog rates 2950/2939/2966 |
+| SOND | dump-backed `sfx/lg_ring_r4_{1,2,3}.ogg` + catalog rates 2950/2939/2966 |
 | UV / menu shell | `games/compilation/` |
 | Dog DMD/credits | caption **Viber Coder: Ryan Fisher** |
 
@@ -42,10 +42,25 @@ Drive folder: https://drive.google.com/drive/folders/1KkH3hNpEG6isq-qKTFMRkrlvUH
 
 | Item | Notes |
 |---|---|
-| SOND PCM binder | Ogg slices are **heuristic** high-variance runs; rates dump-backed |
+| Flipper XY | Shell approx `0x1400/0x2c00 × 0x6800` (DP-29 unrecovered) |
 | SNES/Necro FMV·CDDA | Named playlist slots only |
 | Mednafen/ymir boot smoke | skipped — no `mednafen` binary on this VM |
 | Bit-identical prior `physics.c` | Reconstructed from store contracts |
+
+## DP-33 — SOND PCM binder
+
+`extract-lg-sond-sfx.py` now walks VICTOR.RES SOND TOC region[3]
+(`0x5e7c4`..`0xc0884`) and slices descriptors
+`vol id addr 0 length 001f001f007f`. PCM is s16be at `region[3]+addr`.
+
+| r4 | id | addr | file | frames | rate |
+|---|---|---|---|---|---|
+| 1 | 1 | `0x4a86` | `0x6324a` | 1949 | **2950 Hz** |
+| 2 | 2 | `0x6b1c` | `0x652e0` | 3730 | **2939 Hz** |
+| 3 | 3 | `0xe936` | `0x6d0fa` | 2642 | **2966 Hz** |
+
+A.SH2 RingSfx `@0x060116E0` queues r4 ids; PCM tables live in VICTOR.RES.
+Catalog `pcm_method`: `sond-region3-descriptor`. See `docs/internal/dp33-sond-pcm-binder.md`.
 
 ## DP-30 — MASK `contact_flags` binder
 
