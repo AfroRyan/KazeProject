@@ -1,8 +1,8 @@
 # Compilation frontend progress
 
-**Status (2026-11-24):** Drive assets imported locally. DP-30 binder still green.
-MASK poly/segs + SOND oggs + `lg_phys.wasm` restored into the repo from LG USA
-Redump extract. Flipper shell kept. Caption **Viber Coder: Ryan Fisher**.
+**Status (2026-12-25):** DP-34 Mednafen boot of Last Gladiators USA succeeded
+on the full 86-track cue (KAZe logo → title → Bloody Arena attract).
+DP-30 binder still green. Flipper shell kept. Caption **Viber Coder: Ryan Fisher**.
 
 Workspace: `games/compilation/` · repo `github.com/AfroRyan/KazeProject`
 
@@ -15,7 +15,7 @@ Workspace: `games/compilation/` · repo `github.com/AfroRyan/KazeProject`
 | Saturn BIOS `sega_101.bin` | same · MD5 `85ec9ca4…` | **no** |
 | Saturn BIOS `sega_100.bin` / `saturn_bios.bin` | same · MD5 `af5828fd…` | **no** |
 | `vsaturn.bin` | same · MD5 `ac4e4b65…` | **no** |
-| Mednafen firmware symlinks | `~/.mednafen/firmware/{mpr-17933,sega_101,sega_100}.bin` | local |
+| Mednafen firmware symlinks | `~/.mednafen/firmware/{mpr-17933,sega_101}.bin` | local |
 | Ymir IPL symlinks | `~/.local/share/StrikerX3/Ymir/roms/ipl/` | local |
 | Derived MASK poly 1404B / segs **659** | `assets/physics/victor_MASK_*` | **yes** |
 | Derived SOND oggs + catalog | `assets/physics/sfx/` | **yes** (PCM heuristic) |
@@ -37,6 +37,7 @@ Drive folder: https://drive.google.com/drive/folders/1KkH3hNpEG6isq-qKTFMRkrlvUH
 | SOND | `sfx/lg_ring_r4_{1,2,3}.ogg` + catalog rates 2950/2939/2966 |
 | UV / menu shell | `games/compilation/` |
 | Dog DMD/credits | caption **Viber Coder: Ryan Fisher** |
+| LG USA emulator boot | Mednafen 1.29.0 · full 86-track cue · title + attract |
 
 ## Still missing / approximate
 
@@ -44,8 +45,22 @@ Drive folder: https://drive.google.com/drive/folders/1KkH3hNpEG6isq-qKTFMRkrlvUH
 |---|---|
 | SOND PCM binder | Ogg slices are **heuristic** high-variance runs; rates dump-backed |
 | SNES/Necro FMV·CDDA | Named playlist slots only |
-| Mednafen/ymir boot smoke | skipped — no `mednafen` binary on this VM |
+| Ymir boot smoke | Not installed; Mednafen boot succeeded (DP-34) |
 | Bit-identical prior `physics.c` | Reconstructed from store contracts |
+
+## DP-34 — Mednafen boot smoke
+
+Installed Ubuntu `mednafen` 1.29.0. Restored local BIOS after VM recycle
+(`mpr-17933.bin` MD5 `3240872c70984b6cbfda1586cab68dbe`). Booted the full
+USA cue (Last Track **86**), not track-01-only.
+
+| Check | Result |
+|---|---|
+| Disc | `SGID T-4804H` · `SGAREA UBL` · Region `0x4` |
+| Screens | KAZe logo → LAST GLADIATORS title → Bloody Arena attract |
+
+BIOS/ISO stay local-only. Store evidence: `media/dp34-lg-usa-*.png`.
+See `docs/internal/dp34-lg-usa-mednafen-boot.md`.
 
 ## DP-30 — MASK `contact_flags` binder
 
