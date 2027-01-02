@@ -1,8 +1,8 @@
 # Compilation frontend progress
 
-**Status (2026-11-24):** Drive assets imported locally. DP-30 binder still green.
-MASK poly/segs + SOND oggs + `lg_phys.wasm` restored into the repo from LG USA
-Redump extract. Flipper shell kept. Caption **Viber Coder: Ryan Fisher**.
+**Status (2027-01-02):** DP-35 filled named SNES/Necro FMV·CDDA playlist slots
+with derived rips. Shell playback is wired. Flipper shell kept. Caption
+**Viber Coder: Ryan Fisher**.
 
 Workspace: `games/compilation/` · repo `github.com/AfroRyan/KazeProject`
 
@@ -37,15 +37,34 @@ Drive folder: https://drive.google.com/drive/folders/1KkH3hNpEG6isq-qKTFMRkrlvUH
 | SOND | `sfx/lg_ring_r4_{1,2,3}.ogg` + catalog rates 2950/2939/2966 |
 | UV / menu shell | `games/compilation/` |
 | Dog DMD/credits | caption **Viber Coder: Ryan Fisher** |
+| SNES/Necro/LG playlist media | Derived ogg/webm under `games/compilation/assets/{audio,fmv}` |
 
 ## Still missing / approximate
 
 | Item | Notes |
 |---|---|
-| SOND PCM binder | Ogg slices are **heuristic** high-variance runs; rates dump-backed |
-| SNES/Necro FMV·CDDA | Named playlist slots only |
-| Mednafen/ymir boot smoke | skipped — no `mednafen` binary on this VM |
+| Flipper XY | Shell approx `0x1400/0x2c00 × 0x6800` (DP-29 unrecovered) |
+| Dark Knowledge spoken line | Slot filled with live Necro **TILT** audio; SOUND.RES/CDDA/Whisper did not recover “It’s Dark Knowledge, beware.” |
+| SOND PCM binder | Ogg slices are **heuristic** high-variance runs on this `main` tree; dump-backed binder is PR #1 |
+| Mednafen/ymir boot smoke | skipped on `main`; DP-34 boot succeeded on PR #2 |
 | Bit-identical prior `physics.c` | Reconstructed from store contracts |
+
+## DP-35 — SNES/Necro FMV·CDDA slots
+
+Drive dumps found: BTM USA, SP2 Japan, Necronomicon Japan, LG USA. No named
+dump was missing. ROMs/ISO/cue/bin stay local-only.
+
+| Slot | File | Source |
+|---|---|---|
+| BTM tables | `btm_table_{jj,bb,wz}.ogg` | snes9x live capture |
+| SP2 tables | `sp2_table_{ss,se,st}.ogg` | snes9x live capture |
+| BTM ending / credits | `btm_ending.webm` · `credits_btm.ogg` | staff roll 18.6s |
+| SP2 ending / credits | `sp2_ending.webm` · `credits_sp2.ogg` | staff roll 29.8s |
+| LG CDDA / opening | table + `credits_lg` oggs · `lg_opening.webm` | USA CDDA + AUTODEMO.CPK |
+| Necro CDDA / FMV | Arkham/Bloody/Dreamlands/credits · realms/outro webm | JP CDDA + AVI |
+| Dark Knowledge clip | `necro_clip_dark_knowledge.ogg` | live Arkham tilt 8.2s |
+
+Verify: native harness **RESULT PASS**; smoke **RESULT PASS**; `verify.mjs` **VERIFY OK**.
 
 ## DP-30 — MASK `contact_flags` binder
 

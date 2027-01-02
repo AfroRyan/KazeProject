@@ -1,0 +1,202 @@
+{
+  "cdda": [
+    {
+      "slot": "lg_table_glad",
+      "path": "assets/audio/lg_table_glad.ogg",
+      "source": "Last Gladiators - Digital Pinball (USA) (4S) (Track 03).bin",
+      "track": 3,
+      "title": "Gladiators Main BGM",
+      "skip_pregap_s": 2.0,
+      "bytes": 772972
+    },
+    {
+      "slot": "lg_table_rose",
+      "path": "assets/audio/lg_table_rose.ogg",
+      "source": "Last Gladiators - Digital Pinball (USA) (4S) (Track 24).bin",
+      "track": 24,
+      "title": "Knight of The Roses Main BGM",
+      "skip_pregap_s": 2.0,
+      "bytes": 1064079
+    },
+    {
+      "slot": "lg_table_drago",
+      "path": "assets/audio/lg_table_drago.ogg",
+      "source": "Last Gladiators - Digital Pinball (USA) (4S) (Track 47).bin",
+      "track": 47,
+      "title": "Dragon Showdown Main BGM",
+      "skip_pregap_s": 2.0,
+      "bytes": 854376
+    },
+    {
+      "slot": "lg_table_war",
+      "path": "assets/audio/lg_table_war.ogg",
+      "source": "Last Gladiators - Digital Pinball (USA) (4S) (Track 66).bin",
+      "track": 66,
+      "title": "Warlock Main BGM",
+      "skip_pregap_s": 2.0,
+      "bytes": 919704
+    },
+    {
+      "slot": "credits_lg",
+      "path": "assets/audio/credits_lg.ogg",
+      "source": "Last Gladiators - Digital Pinball (USA) (4S) (Track 86).bin",
+      "track": 86,
+      "title": "Game Select & Option",
+      "skip_pregap_s": 2.0,
+      "bytes": 3753028
+    },
+    {
+      "slot": "necro_arkham",
+      "path": "assets/audio/necro_arkham.ogg",
+      "source": "Digital Pinball - Necronomicon (Japan) (Track 03).bin",
+      "track": 3,
+      "title": "Arkham 1",
+      "skip_pregap_s": 2.0,
+      "bytes": 1431549
+    },
+    {
+      "slot": "necro_bloody",
+      "path": "assets/audio/necro_bloody.ogg",
+      "source": "Digital Pinball - Necronomicon (Japan) (Track 18).bin",
+      "track": 18,
+      "title": "Cult of the Bloody Tongue 1",
+      "skip_pregap_s": 2.0,
+      "bytes": 2414509
+    },
+    {
+      "slot": "necro_dreamlands",
+      "path": "assets/audio/necro_dreamlands.ogg",
+      "source": "Digital Pinball - Necronomicon (Japan) (Track 33).bin",
+      "track": 33,
+      "title": "Dream Lands 1",
+      "skip_pregap_s": 2.0,
+      "bytes": 1793196
+    },
+    {
+      "slot": "credits_necro",
+      "path": "assets/audio/credits_necro.ogg",
+      "source": "Digital Pinball - Necronomicon (Japan) (Track 45).bin",
+      "track": 45,
+      "title": "Necronomicon",
+      "skip_pregap_s": 2.0,
+      "bytes": 2172403
+    }
+  ],
+  "fmv": [
+    {
+      "slot": "lg_opening",
+      "path": "assets/fmv/lg_opening.webm",
+      "source": "AUTODEMO.CPK",
+      "note": "LG AUTODEMO.CPK Cinepak attract/opening",
+      "bytes": 10449339
+    },
+    {
+      "slot": "necro_realms_1",
+      "path": "assets/fmv/necro_realms_1.webm",
+      "source": "ARKHAM.AVI",
+      "note": "Arkham Realms TrueMotion",
+      "bytes": 1291923
+    },
+    {
+      "slot": "necro_realms_2",
+      "path": "assets/fmv/necro_realms_2.webm",
+      "source": "BLOOD.AVI",
+      "note": "Bloody Tongue Realms TrueMotion",
+      "bytes": 1519762
+    },
+    {
+      "slot": "necro_outro",
+      "path": "assets/fmv/necro_outro.webm",
+      "source": "EPILOGUE.AVI",
+      "note": "Necro epilogue TrueMotion",
+      "bytes": 9447801
+    },
+    {
+      "slot": "btm_ending",
+      "path": "assets/fmv/btm_ending.webm",
+      "source": "Super Pinball - Behind the Mask (USA).sfc",
+      "note": "Live snes9x Conquest staff roll, VP8/Vorbis 512x478, 18.6s",
+      "bytes": 1153469
+    },
+    {
+      "slot": "sp2_ending",
+      "path": "assets/fmv/sp2_ending.webm",
+      "source": "Super Pinball II - The Amazing Odyssey (Japan).sfc",
+      "note": "Live snes9x ending staff roll, VP8/Vorbis 512x478, 29.8s",
+      "bytes": 2112865
+    }
+  ],
+  "missing": [],
+  "snes": [
+    {
+      "slot": "btm_table_jj",
+      "path": "assets/audio/btm_table_jj.ogg",
+      "source": "Super Pinball - Behind the Mask (USA).sfc",
+      "note": "Live snes9x table capture, Vorbis",
+      "bytes": 1210109
+    },
+    {
+      "slot": "btm_table_bb",
+      "path": "assets/audio/btm_table_bb.ogg",
+      "source": "Super Pinball - Behind the Mask (USA).sfc",
+      "note": "Live snes9x table capture, Vorbis",
+      "bytes": 1350287
+    },
+    {
+      "slot": "btm_table_wz",
+      "path": "assets/audio/btm_table_wz.ogg",
+      "source": "Super Pinball - Behind the Mask (USA).sfc",
+      "note": "Live snes9x table capture, Vorbis",
+      "bytes": 1265727
+    },
+    {
+      "slot": "sp2_table_ss",
+      "path": "assets/audio/sp2_table_ss.ogg",
+      "source": "Super Pinball II - The Amazing Odyssey (Japan).sfc",
+      "note": "Live snes9x table capture, Vorbis",
+      "bytes": 967223
+    },
+    {
+      "slot": "sp2_table_se",
+      "path": "assets/audio/sp2_table_se.ogg",
+      "source": "Super Pinball II - The Amazing Odyssey (Japan).sfc",
+      "note": "Live snes9x table capture, Vorbis",
+      "bytes": 974525
+    },
+    {
+      "slot": "sp2_table_st",
+      "path": "assets/audio/sp2_table_st.ogg",
+      "source": "Super Pinball II - The Amazing Odyssey (Japan).sfc",
+      "note": "Live snes9x table capture, Vorbis",
+      "bytes": 1047765
+    },
+    {
+      "slot": "credits_btm",
+      "path": "assets/audio/credits_btm.ogg",
+      "source": "Super Pinball - Behind the Mask (USA).sfc",
+      "note": "Staff-roll audio from live Conquest ending capture, 18.6s",
+      "bytes": 319888
+    },
+    {
+      "slot": "credits_sp2",
+      "path": "assets/audio/credits_sp2.ogg",
+      "source": "Super Pinball II - The Amazing Odyssey (Japan).sfc",
+      "note": "Staff-roll audio from live ending capture, 29.8s",
+      "bytes": 470180
+    },
+    {
+      "slot": "necro_clip_dark_knowledge",
+      "path": "assets/audio/necro_clip_dark_knowledge.ogg",
+      "source": "Digital Pinball - Necronomicon (Japan).cue",
+      "note": "Live Mednafen Arkham tilt capture (TILT overlay). Spoken 'It is Dark Knowledge...Beware' was not recovered from SOUND.RES, CDDA, SH2 ASCII, or Whisper ASR; slot filled with the real tilt-event audio.",
+      "bytes": 136077
+    }
+  ],
+  "dumps": {
+    "btm": "Drive BTM USA / Rev 1 \u2014 found",
+    "sp2": "Drive SP2 Japan \u2014 found",
+    "necro": "Drive Necronomicon Japan zip \u2014 found",
+    "lg_usa": "Drive LG USA \u2014 found",
+    "btm_europe_japan": "listed on Drive, not required for named slots"
+  }
+}
