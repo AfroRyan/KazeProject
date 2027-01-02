@@ -61,6 +61,20 @@ check(existsSync(join(root, "assets/credits/ultimate-victors-dog-credits-crop.pn
 /* victors-play expects document — caption checked via source only */
 const playSrc = readFileSync(join(root, "js/victors-play.js"), "utf8");
 check(playSrc.includes("Viber Coder: Ryan Fisher"), "victors-play caption locked");
+check(playSrc.includes("assets/audio/btm_table_jj.ogg"), "BTM JJ bed wired");
+check(playSrc.includes("assets/fmv/necro_outro.webm"), "Necro outro FMV wired");
+check(playSrc.includes("assets/audio/necro_clip_dark_knowledge.ogg"), "Dark Knowledge clip wired");
+check(existsSync(join(root, "assets/audio/lg_table_glad.ogg")), "LG Gladiators CDDA ogg");
+check(existsSync(join(root, "assets/fmv/lg_opening.webm")), "LG opening FMV webm");
+check(existsSync(join(root, "assets/fmv/btm_ending.webm")), "BTM ending FMV webm");
+check(existsSync(join(root, "assets/fmv/sp2_ending.webm")), "SP2 ending FMV webm");
+check(existsSync(join(root, "assets/audio/credits_btm.ogg")), "BTM credits ogg");
+check(existsSync(join(root, "assets/audio/credits_sp2.ogg")), "SP2 credits ogg");
+check(existsSync(join(root, "assets/audio/necro_clip_dark_knowledge.ogg")), "Dark Knowledge clip ogg");
+check(playSrc.includes("assets/fmv/btm_ending.webm"), "BTM ending wired");
+check(playSrc.includes("assets/fmv/sp2_ending.webm"), "SP2 ending wired");
+check(playSrc.includes("assets/audio/credits_btm.ogg"), "BTM credits wired");
+check(playSrc.includes("assets/audio/credits_sp2.ogg"), "SP2 credits wired");
 
 /* Optional poly / segs from ISO extract */
 const segsPath = join(root, "assets/physics/victor_MASK_segs.bin");

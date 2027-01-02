@@ -92,6 +92,7 @@ Same tables as above for free play, plus:
 
 ## Stub policy
 
-Every slot is named in `games/compilation/assets/manifest.json`. All
-priority FMV/audio slots including **table beds** are **real** (Saturn CDDA
-+ SNES SPC + ending stills). See `docs/compilation-progress.md`.
+Every slot is named in `games/compilation/assets/manifest.json`. Priority
+FMV/audio slots including **table beds** are **real** derived rips (Saturn
+CDDA/AVI, SNES live captures, staff-roll endings). Dark Knowledge clip is
+live Necro tilt audio. See `docs/compilation-progress.md`.

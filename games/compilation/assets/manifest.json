@@ -27,6 +27,41 @@
         "/tmp/lg-iso/fs/VICTOR.RES"
       ]
     },
-    "fmv_audio": "named slots in docs/ultimate-conquest-playlist.md — not in tree (no CDDA/ROM dumps)"
+    "fmv_audio": {
+      "present": [
+        "assets/audio/btm_table_jj.ogg",
+        "assets/audio/btm_table_bb.ogg",
+        "assets/audio/btm_table_wz.ogg",
+        "assets/audio/sp2_table_ss.ogg",
+        "assets/audio/sp2_table_se.ogg",
+        "assets/audio/sp2_table_st.ogg",
+        "assets/audio/lg_table_glad.ogg",
+        "assets/audio/lg_table_rose.ogg",
+        "assets/audio/lg_table_drago.ogg",
+        "assets/audio/lg_table_war.ogg",
+        "assets/audio/necro_arkham.ogg",
+        "assets/audio/necro_bloody.ogg",
+        "assets/audio/necro_dreamlands.ogg",
+        "assets/audio/credits_btm.ogg",
+        "assets/audio/credits_sp2.ogg",
+        "assets/audio/credits_lg.ogg",
+        "assets/audio/credits_necro.ogg",
+        "assets/audio/necro_clip_dark_knowledge.ogg",
+        "assets/fmv/btm_ending.webm",
+        "assets/fmv/sp2_ending.webm",
+        "assets/fmv/lg_opening.webm",
+        "assets/fmv/necro_realms_1.webm",
+        "assets/fmv/necro_realms_2.webm",
+        "assets/fmv/necro_outro.webm",
+        "assets/audio/playlist_rip_catalog.json"
+      ],
+      "local_only_not_in_git": [
+        "/workspace/roms/snes/ (BTM USA, SP2 Japan .sfc)",
+        "/workspace/roms/necro/ (Necronomicon Japan cue/bin)",
+        "/workspace/roms/lg_usa/ (LG USA cue/bin)",
+        "/tmp/necro-iso/fs/NECRO/ (AVI/RES extracts)",
+        "/tmp/lg-iso/fs/AUTODEMO.CPK"
+      ]
+    }
   }
 }

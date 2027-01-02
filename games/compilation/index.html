@@ -23,6 +23,8 @@
         <p id="unlock-note" class="meta" style="color:var(--mute);margin-top:0.75rem"></p>
         <div class="cta-row">
           <button class="primary" id="btn-play" type="button">Play Victors</button>
+          <button id="btn-media" type="button">Play table media</button>
+          <button id="btn-uc" type="button">Ultimate Conquest</button>
           <button id="btn-credits" type="button">UV Credits</button>
         </div>
         <div class="dmd" title="Ultimate Victors dog DMD">
@@ -54,7 +56,16 @@
           <button id="btn-credits-back" type="button">Back</button>
         </div>
       </section>
+
+      <section id="fmv-stage" class="fmv-stage panel">
+        <video id="fmv-video" playsinline controls></video>
+        <div class="cta-row" style="justify-content:center">
+          <button id="btn-fmv-skip" type="button">Skip FMV</button>
+        </div>
+      </section>
     </main>
+    <audio id="bgm-audio" preload="none"></audio>
+    <audio id="clip-audio" preload="none"></audio>
 
     <footer class="footer-note">
       Flipper pivots shell 0x1400/0x2c00×0x6800 · DP-30 contact_flags binder · no ROMs in tree
